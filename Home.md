@@ -10,4 +10,8 @@ Table of Contents
 + [Getting started](#getting-started)
 
 ## Getting started ##
+ - [What is Amazon EC2 Systems Manager?](http://docs.aws.amazon.com/systems-manager/latest/userguide/what-is-systems-manager.html)
+ - [Systems Manager Prerequisites](http://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-setting-up.html)
+ - [Installing Systems Manager agent on EC2 instances](http://docs.aws.amazon.com/systems-manager/latest/userguide/ssm-agent.html)
+ - [Installing Systems Manager agent on Hybrid (onpremises) instances](http://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-managedinstances.html)
 
